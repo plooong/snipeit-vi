@@ -1,0 +1,81 @@
+<?php
+
+return [
+
+    'update' => [
+        'error' => 'Có lỗi xảy ra khi cập nhật. ',
+        'success' => 'Cập nhật cài đặt thành công.',
+    ],
+    'backup' => [
+        'delete_confirm' => 'Bạn có chắc chắn muốn xóa tệp sao lưu này? Hành động này không thể được hoàn tác.',
+        'file_deleted' => 'Tệp sao lưu đã được xoá thành công.',
+        'generated' => 'Một tập tin sao lưu mới được tạo thành công.',
+        'file_not_found' => 'Tập tin sao lưu không tìm thấy trên máy chủ.',
+        'restore_warning' => 'Yes, restore it. I acknowledge that this will overwrite any existing data currently in the database. This will also log out all of your existing users (including you).',
+        'restore_confirm' => 'Are you sure you wish to restore your database from :filename?',
+        'delete_disabled_help' => 'Deleting backups is disabled. Contact your administrator if you wish to enable deleting backups.',
+    ],
+    'restore' => [
+        'success' => 'Dữ liệu sao lưu đã được khôi phục. Vui lòng đăng nhập lại.',
+        'archive_invalid' => 'Tệp sao lưu được chọn (:filename) không phải là tệp zip hợp lệ. Khôi phục đã bị hủy trước khi chạm vào cơ sở dữ liệu.',
+        'zip_extension_missing' => 'Tiện mở rộng PHP zip chưa được tải trên máy chủ này. Không thể xác thực tệp sao lưu và khôi phục đã bị hủy để tránh mất dữ liệu. Hãy yêu cầu quản trị viên máy chủ cài đặt ext-zip.',
+        'pre_backup_failed' => 'Không thể tạo bản sao lưu an toàn trước khi khôi phục. Khôi phục đã bị hủy để không xóa cơ sở dữ liệu hiện tại mà không có đường phục hồi.',
+        'failed_with_backup' => 'Khôi phục thất bại. Cơ sở dữ liệu hiện tại đã bị xóa trong quá trình thử khôi phục, nhưng một bản sao lưu trước khi khôi phục đã được lưu tại :backup và có thể dùng để phục hồi.',
+    ],
+    'purge' => [
+        'error' => 'Đã xảy ra lỗi trong khi xóa.',
+        'validation_failed' => 'Xác nhận thanh lọc của bạn không chính xác. Vui lòng nhập từ "DELETE" vào hộp xác nhận.',
+        'success' => 'Đã xoá thành công hồ sơ thành công.',
+    ],
+    'mail' => [
+        'sending' => 'Đang gửi email kiểm tra...',
+        'success' => 'Đã gửi thư!',
+        'error' => 'Không thể gửi được thư.',
+        'additional' => 'Không có thông báo lỗi bổ sung. Hãy kiểm tra cài đặt mail và nhật ký ứng dụng.',
+    ],
+    'ldap' => [
+        'testing' => 'Testing LDAP Connection, Binding & Query ...',
+        '500' => '500 Server Error. Please check your server logs for more information.',
+        'error' => 'Đã xảy ra lỗi :(',
+        'sync_success' => 'A sample of 10 users returned from the LDAP server based on your settings:',
+        'testing_authentication' => 'Testing LDAP Authentication...',
+        'authentication_success' => 'User authenticated against LDAP successfully!',
+    ],
+    'labels' => [
+        'null_template' => 'Không tìm thấy mẫu nhãn. Vui lòng chọn một mẫu.',
+    ],
+    'webhook' => [
+        'sending' => 'Sending :app test message...',
+        'success' => 'Your :webhook_name Integration works!',
+        'success_pt1' => 'Thành công! Kiểm tra tại ',
+        'success_pt2' => ' channel for your test message, and be sure to click SAVE below to store your settings.',
+        '500' => '500 Server Error.',
+        'error' => 'Something went wrong. :app responded with: :error_message',
+        'error_redirect' => 'ERROR: 301/302 :endpoint returns a redirect. For security reasons, we don’t follow redirects. Please use the actual endpoint.',
+        'error_misc' => 'Đã xảy ra lỗi. :( ',
+        'webhook_fail' => ' webhook notification failed: Check to make sure the URL is still valid.',
+        'webhook_channel_not_found' => ' webhook channel not found.',
+        'ms_teams_deprecation' => 'The selected Microsoft Teams webhook URL will be deprecated Dec 31st, 2025. Please use a workflow URL. Microsoft\'s documentation on creating a workflow can be found <a href="https://support.microsoft.com/en-us/office/create-incoming-webhooks-with-workflows-for-microsoft-teams-8ae491c7-0394-4861-ba59-055e33f75498" target="_blank"> here.</a>',
+    ],
+    'location_scoping' => [
+        'not_saved' => 'Cài đặt của bạn chưa được lưu.',
+        'mismatch' => 'Có 1 mục trong cơ sở dữ liệu cần chú ý trước khi bật phạm vi địa điểm.|Có :count mục trong cơ sở dữ liệu cần chú ý trước khi bật phạm vi địa điểm.',
+    ],
+    'oauth' => [
+        'token_revoked' => 'Mã truy cập cá nhân đã được thu hồi thành công.',
+        'token_unrevoked' => 'Mã truy cập cá nhân đã được khôi phục thành công.',
+        'token_not_found' => 'Không tìm thấy mã truy cập cá nhân đó.',
+        'token_revoke_error' => 'Đã xảy ra lỗi khi thu hồi mã.',
+        'token_unrevoke_error' => 'Đã xảy ra lỗi khi khôi phục mã.',
+        'client_created' => 'OAuth client đã được tạo thành công.',
+        'client_updated' => 'OAuth client đã được cập nhật thành công.',
+        'client_deleted' => 'OAuth client đã được xóa thành công.',
+        'client_revoked' => 'OAuth client đã được thu hồi thành công.',
+        'client_unrevoked' => 'OAuth client đã được khôi phục thành công.',
+        'client_not_found' => 'Không tìm thấy OAuth client đó.',
+        'token_deleted' => 'Mã đã được thu hồi thành công.',
+        'client_delete_denied' => 'Bạn không được phép xóa client này.',
+        'client_edit_denied' => 'Bạn không được phép chỉnh sửa client này.',
+        'token_delete_denied' => 'Bạn không được phép thu hồi mã này.',
+    ],
+];
