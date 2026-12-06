@@ -1,16 +1,16 @@
 <?php
 
 return [
-    'about_templates' => 'About Saved Templates',
-    'saving_templates_description' => 'Select your options, then enter the name of your template in the box above and click the \'Save Template\' button. Use the dropdown to select a previously saved template.',
+    'about_templates' => 'Giới thiệu về mẫu đã lưu',
+    'saving_templates_description' => 'Chọn tùy chọn của bạn, nhập tên mẫu vào ô phía trên và nhấn nút "Lưu mẫu". Dùng danh sách thả xuống để chọn mẫu đã lưu trước đó.',
     'create' => [
-        'success' => 'Template saved successfully',
+        'success' => 'Mẫu đã được lưu thành công',
     ],
     'update' => [
-        'success' => 'Template updated successfully',
+        'success' => 'Mẫu đã được cập nhật thành công',
     ],
     'delete' => [
-        'success' => 'Template deleted',
-        'no_delete_permission' => 'Template does not exist or you do not have permission to delete it.',
+        'success' => 'Mẫu đã được xóa',
+        'no_delete_permission' => 'Mẫu không tồn tại hoặc bạn không có quyền xóa nó.',
     ],
 ];

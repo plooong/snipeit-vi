@@ -1,19 +1,19 @@
 <?php
 
 return [
-    'about' => 'About Status Types',
+    'about' => 'Giới thiệu về loại tình trạng',
     'archived' => 'Đã lưu trữ',
     'create' => 'Tạo tình trạng nhãn',
     'color' => 'Màu đồ thị',
     'default_label' => 'Nhãn mặc định',
     'default_label_help' => 'Điều này được sử dụng để đảm bảo thông dụng nhất của tình trạng nhãn xuất hiện ở phía trên hộp chọn khi tạo/chỉnh sửa tài sản.',
     'deployable' => 'Cho phép cấp phát',
-    'info' => 'Status label types are used to describe the various states your assets could be in. They may be out for repair, lost/stolen, etc. You can create new status labels for your deployable, pending and archived assets according to your own workflow. For more information, <a href="https://snipe-it.readme.io/docs/overview#status-labels" target="_blank">see the documentation <i class="fa fa-external-link"></i></a>.',
+    'info' => 'Các loại nhãn tình trạng dùng để mô tả các trạng thái khác nhau của tài sản. Chúng có thể đang sửa chữa, bị mất/bị đánh cắp, v.v. Bạn có thể tạo nhãn tình trạng mới cho tài sản có thể triển khai, đang chờ và đã lưu trữ theo quy trình làm việc của mình. Để biết thêm thông tin, <a href="https://snipe-it.readme.io/docs/overview#status-labels" target="_blank">xem tài liệu <i class="fa fa-external-link"></i></a>.',
     'name' => 'Tên tình trạng',
     'pending' => 'Đang chờ',
     'status_type' => 'Loại tình trạng',
     'show_in_nav' => 'Hiển thị trong trình đơn bên cạnh',
-    'status_label' => 'Status Label',
+    'status_label' => 'Nhãn tình trạng',
     'title' => 'Nhãn tình trạng',
     'undeployable' => 'Không cho phép cấp phát',
     'update' => 'Cập nhật tình trạng nhãn',

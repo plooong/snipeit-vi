@@ -1,24 +1,24 @@
 <?php
 
 return [
-    'not_found' => 'Maintenance type not found.',
+    'not_found' => 'Không tìm thấy loại bảo trì.',
     'create' => [
-        'error' => 'Maintenance type was not created, please try again.',
-        'success' => 'Maintenance type created successfully.',
+        'error' => 'Loại bảo trì chưa được tạo, vui lòng thử lại.',
+        'success' => 'Loại bảo trì đã được tạo thành công.',
     ],
     'update' => [
-        'error' => 'Maintenance type was not updated, please try again.',
-        'success' => 'Maintenance type updated successfully.',
+        'error' => 'Loại bảo trì chưa được cập nhật, vui lòng thử lại.',
+        'success' => 'Loại bảo trì đã được cập nhật thành công.',
     ],
     'delete' => [
-        'confirm' => 'Are you sure you wish to delete this maintenance type?',
-        'error' => 'There was an issue deleting this maintenance type. Please try again.',
-        'success' => 'The maintenance type was deleted successfully.',
-        'bulk_success' => 'Maintenance type deleted successfully.|:count maintenance types were deleted successfully.',
-        'partial_success' => 'Maintenance type deleted successfully. See additional information below. | :count maintenance types were deleted successfully. See additional information below.',
+        'confirm' => 'Bạn có chắc chắn muốn xóa loại bảo trì này không?',
+        'error' => 'Có lỗi khi xóa loại bảo trì này. Vui lòng thử lại.',
+        'success' => 'Loại bảo trì đã được xóa thành công.',
+        'bulk_success' => 'Loại bảo trì đã được xóa thành công.|:count loại bảo trì đã được xóa thành công.',
+        'partial_success' => 'Loại bảo trì đã được xóa thành công. Xem thêm thông tin bên dưới. | :count loại bảo trì đã được xóa thành công. Xem thêm thông tin bên dưới.',
     ],
     'complete' => [
-        'success' => 'Maintenance marked as complete.',
-        'error' => 'There was an issue marking this maintenance as complete. Please try again.',
+        'success' => 'Bảo trì đã được đánh dấu là hoàn thành.',
+        'error' => 'Có lỗi khi đánh dấu bảo trì là hoàn thành. Vui lòng thử lại.',
     ],
 ];

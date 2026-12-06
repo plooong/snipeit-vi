@@ -20,8 +20,8 @@ return [
         'confirm' => 'Bạn có chắc muốn xoá phụ kiện này không?',
         'error' => 'Có lỗi xảy ra khi xoá phụ kiện. Vui lòng thử lại.',
         'success' => 'Phụ kiện đã được xoá thành công.',
-        'bulk_success' => 'Accessory deleted successfully.|:count accessories were deleted successfully.',
-        'partial_success' => ':count accessory was deleted successfully, but others could not be deleted. See below for details.|:count accessories were deleted successfully, but others could not be deleted. See below for details.',
+        'bulk_success' => 'Phụ kiện đã được xóa thành công.|:count phụ kiện đã được xóa thành công.',
+        'partial_success' => ':count phụ kiện đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count phụ kiện đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
     ],
 
     'checkout' => [
@@ -30,7 +30,7 @@ return [
         'unavailable' => 'Không có sẵn phụ kiện để xuất. Hãy kiểm tra số lượng có sẵn',
         'user_does_not_exist' => 'Người dùng này không tồn tại. Bạn hãy thử lại.',
         'checkout_qty' => [
-            'lte' => 'There is currently only one available accessory of this type, and you are trying to check out :checkout_qty. Please adjust the checkout quantity or the total stock of this accessory and try again.|There are :number_currently_remaining total available accessories, and you are trying to check out :checkout_qty. Please adjust the checkout quantity or the total stock of this accessory and try again.',
+            'lte' => 'Hiện chỉ còn một phụ kiện loại này, nhưng bạn đang cố cấp phát :checkout_qty. Hãy điều chỉnh số lượng hoặc tổng tồn kho rồi thử lại.|Hiện còn :number_currently_remaining phụ kiện, nhưng bạn đang cố cấp phát :checkout_qty. Hãy điều chỉnh số lượng hoặc tổng tồn kho rồi thử lại.',
         ],
 
     ],

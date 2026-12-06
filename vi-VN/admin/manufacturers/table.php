@@ -10,7 +10,7 @@ return [
     'support_email' => 'Hỗ trợ Email',
     'support_phone' => 'Điện thoại hỗ trợ',
     'support_url' => 'URL Hỗ trợ',
-    'warranty_lookup_url' => 'Warranty Lookup URL',
+    'warranty_lookup_url' => 'URL tra cứu bảo hành',
     'update' => 'Cập nhật hãng sản xuất',
 
 ];

@@ -7,7 +7,7 @@ return [
     'no_association' => 'CẢNH BÁO! Model tài sản cho cho thiết bị này không hợp lệ hoặc bị thiếu!',
     'no_association_fix' => 'Điều này sẽ phá vỡ mọi thứ theo những cách kỳ lạ và khủng khiếp. Hãy chỉnh sửa tài sản này ngay bây giờ để gán cho nó một model.',
     'assoc_users' => 'Tài sản này hiện tại đang liên kết với ít nhất một hoặc nhiều tài sản và không thể xóa. Xin vui lòng xóa tài sản, và cố gắng thử lại lần nữa. ',
-    'invalid_category_type' => 'This category must be an asset category.',
+    'invalid_category_type' => 'Danh mục này phải là danh mục tài sản.',
 
     'create' => [
         'error' => 'Kiểu tài sản chưa được tạo, xin thử lại.',
@@ -34,13 +34,13 @@ return [
     'bulkedit' => [
         'error' => 'Không có trường nào được thay đổi, vì vậy không có gì được cập nhật.',
         'success' => 'Model đã được cập nhật thành công. |:model_count models đã được cập nhật thành công.',
-        'warn' => 'You are about to update the properties of the following model:|You are about to edit the properties of the following :model_count models:',
+        'warn' => 'Bạn sắp cập nhật thuộc tính của model sau:|Bạn sắp chỉnh sửa thuộc tính của :model_count model sau:',
 
     ],
 
     'bulkdelete' => [
         'error' => 'Không có mục nào được chọn, nên không có gì bị xóa cả.',
-        'nothing_deletable' => 'None of the selected models can be deleted because they still have assets associated with them.',
+        'nothing_deletable' => 'Không có model nào được chọn có thể xóa vì chúng vẫn còn tài sản liên kết.',
         'success' => 'Model đã xóa!|:success_count model đã xóa!',
         'success_partial' => ':success_count model(s) kiểu tài sản đã được xóa, tuy nhiên có :fail_count loại không cho phép xóa vì chúng vẫn còn gắn liên kết đết tài sản.',
     ],

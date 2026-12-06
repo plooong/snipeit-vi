@@ -2,7 +2,7 @@
 
 return [
 
-    'select_language' => 'Select a Language',
+    'select_language' => 'Chọn ngôn ngữ',
     'languages' => [
         'en-US' => 'English, US',
         'en-GB' => 'English, UK',
@@ -69,8 +69,8 @@ return [
         'zu-ZA' => 'Zulu',
     ],
 
-    'select_country' => 'Select a Country',
-    'select_currency' => 'Select a currency',
+    'select_country' => 'Chọn quốc gia',
+    'select_currency' => 'Chọn tiền tệ',
 
     'countries' => [
         'AC' => 'Ascension Island',

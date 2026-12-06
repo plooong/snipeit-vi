@@ -126,7 +126,7 @@ return [
         'symbols' => 'Trường :attribute phải chứa ít nhất một ký tự đặc biệt.',
         'uncompromised' => ':attribute đã xuất hiện trong một vụ rò rỉ dữ liệu. Vui lòng chọn :attribute khác.',
     ],
-    'percent' => 'The depreciation minimum must be between 0 and 100 when depreciation type is percentage.',
+    'percent' => 'Giá trị tối thiểu khấu hao phải nằm trong khoảng 0 và 100 khi loại khấu hao là phần trăm.',
 
     'present' => 'Trường thuộc tính: phải có mặt.',
     'present_if' => 'Trường :attribute phải có mặt khi :other là :value.',
@@ -177,10 +177,10 @@ return [
     'external_url' => 'Trường :attribute phải là URL ngoài hợp lệ (http:// hoặc https://) không trỏ đến địa chỉ riêng tư hoặc cục bộ.',
     'asset_tag_pattern_placeholder' => 'Mẫu thẻ tài sản phải chứa ít nhất một ký tự thay thế từ :placeholders, nếu không mọi tài sản đồng bộ sẽ nhận cùng một thẻ và chỉ cái đầu tiên được lưu.',
     'custom_http_extras_json' => [
-        'not_json' => 'Custom Extras must be valid JSON. Parser error: :error',
-        'not_array' => 'Custom Extras must be a JSON array (starting with [ and ending with ]).',
-        'entry_not_object' => 'Custom Extras entry #:index must be a JSON object with key, label, and path fields.',
-        'missing_field' => 'Custom Extras entry #:index is missing the required ":field" field.',
+        'not_json' => 'Custom Extras phải là JSON hợp lệ. Lỗi phân tích: :error',
+        'not_array' => 'Custom Extras phải là mảng JSON (bắt đầu bằng [ và kết thúc bằng ]).',
+        'entry_not_object' => 'Mục Custom Extras #:index phải là JSON object có các trường key, label và path.',
+        'missing_field' => 'Mục Custom Extras #:index thiếu trường bắt buộc ":field".',
     ],
     'ulid' => 'Trường :attribute phải là ULID hợp lệ.',
     'uuid' => 'Trường :attribute phải là UUID hợp lệ.',
@@ -229,9 +229,9 @@ return [
         'invalid_value_in_field' => 'Giá trị không hợp lệ trong trường này',
 
         'ldap_username_field' => [
-            'not_in' => '<code>sAMAccountName</code> (mixed case) will likely not work. You should use <code>samaccountname</code> (lowercase) instead.',
+            'not_in' => '<code>sAMAccountName</code> (viết hoa xen kẽ) có thể không hoạt động. Hãy dùng <code>samaccountname</code> (viết thường) thay thế.',
         ],
-        'ldap_auth_filter_query' => ['not_in' => '<code>uid=samaccountname</code> is probably not a valid auth filter. You probably want <code>uid=</code> '],
+        'ldap_auth_filter_query' => ['not_in' => '<code>uid=samaccountname</code> có thể không phải bộ lọc xác thực hợp lệ. Bạn có thể muốn dùng <code>uid=</code> '],
         'ldap_filter' => ['regex' => 'This value should probably not be wrapped in parentheses.'],
 
     ],
@@ -247,7 +247,7 @@ return [
     */
 
     'attributes' => [
-        'serials.*' => 'Serial Number',
+        'serials.*' => 'Số serial',
         'asset_tags.*' => 'Thẻ tài sản',
     ],
 

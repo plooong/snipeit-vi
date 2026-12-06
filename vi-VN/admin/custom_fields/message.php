@@ -5,7 +5,7 @@ return [
     'field' => [
         'invalid' => 'Lĩnh vực đó không tồn tại.',
         'already_added' => 'Trường đã được thêm',
-        'none_selected' => 'No field selected',
+        'none_selected' => 'Chưa chọn trường nào',
 
         'create' => [
             'error' => 'Trường không được tạo, vui lòng thử lại.',
@@ -23,9 +23,9 @@ return [
             'error' => 'Đã xảy ra sự cố khi xóa trường. Vui lòng thử lại.',
             'success' => 'Trường đã bị xóa thành công.',
             'in_use' => 'Trường vẫn đang được sử dụng.',
-            'in_use_named' => ':name is still attached to at least one fieldset and cannot be deleted.',
-            'bulk_success' => 'Field deleted successfully.|:count fields were deleted successfully.',
-            'partial_success' => ':count field was deleted successfully, but others could not be deleted. See below for details.|:count fields were deleted successfully, but others could not be deleted. See below for details.',
+            'in_use_named' => ':name vẫn còn được đính kèm với ít nhất một fieldset và không thể xóa.',
+            'bulk_success' => 'Trường đã được xóa thành công.|:count trường đã được xóa thành công.',
+            'partial_success' => ':count trường đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count trường đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
         ],
 
     ],
@@ -49,20 +49,20 @@ return [
             'error' => 'Có vấn đề xóa fieldset. Vui lòng thử lại.',
             'success' => 'Fieldset đã bị xóa thành công.',
             'in_use' => 'Fieldset vẫn đang được sử dụng.',
-            'in_use_named' => ':name is still attached to at least one asset model and cannot be deleted.',
-            'bulk_success' => 'Fieldset deleted successfully.|:count fieldsets were deleted successfully.',
-            'partial_success' => ':count fieldset was deleted successfully, but others could not be deleted. See below for details.|:count fieldsets were deleted successfully, but others could not be deleted. See below for details.',
+            'in_use_named' => ':name vẫn còn được đính kèm với ít nhất một model tài sản và không thể xóa.',
+            'bulk_success' => 'Fieldset đã được xóa thành công.|:count fieldset đã được xóa thành công.',
+            'partial_success' => ':count fieldset đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count fieldset đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
         ],
 
         'clone' => [
-            'success' => 'Fieldset cloned successfully.',
+            'success' => 'Fieldset đã được nhân bản thành công.',
         ],
 
     ],
 
     'fieldset_default_value' => [
 
-        'error' => 'Error validating default fieldset values.',
+        'error' => 'Lỗi khi xác thực giá trị mặc định của fieldset.',
 
     ],
 

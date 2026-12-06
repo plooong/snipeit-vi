@@ -23,7 +23,7 @@ return [
         'confirm' => 'Bạn có chắc chắn muốn xoá thành phần này?',
         'error' => 'Đã xảy ra sự cố khi xóa thành phần này. Vui lòng thử lại.',
         'success' => 'Thành phần đã được xóa thành công.',
-        'error_qty' => 'Some components of this type are still checked out. Please check them in and try again.',
+        'error_qty' => 'Một số linh kiện loại này vẫn đang được cấp phát. Vui lòng thu hồi về trước khi xóa.',
     ],
 
     'checkout' => [

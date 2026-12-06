@@ -14,12 +14,12 @@ return [
     'info' => 'Thông tin bản quyền',
     'license_seats' => 'Số lượng chỗ cấp phép',
     'seat' => 'Seat',
-    'seat_count' => 'Seat :count',
+    'seat_count' => 'Chỗ :count',
     'seats' => 'Seats',
     'software_licenses' => 'Bản quyền phần mềm',
     'user' => 'Người dùng',
     'view' => 'Xem bản quyền',
-    'delete_disabled' => 'This license cannot be deleted yet because some seats are still checked out.',
+    'delete_disabled' => 'Bản quyền này chưa thể xóa vì một số chỗ vẫn đang được cấp phát.',
     'bulk' => [
         'checkin_all' => [
             'button' => 'Thu hồi tất cả chỗ',

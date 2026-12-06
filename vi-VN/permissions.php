@@ -36,7 +36,7 @@ return [
 
     'assets' => [
         'name' => 'Tài sản',
-        'note' => 'Grants access to the Assets section of the application. ',
+        'note' => 'Cấp quyền truy cập vào phần Tài sản của ứng dụng.',
     ],
 
     'assetsview' => [
@@ -83,7 +83,7 @@ return [
 
     'accessories' => [
         'name' => 'Phụ kiện',
-        'note' => 'Grants access to the Accessories section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Phụ kiện của ứng dụng.',
     ],
 
     'accessoriesview' => [
@@ -153,7 +153,7 @@ return [
 
     'consumables' => [
         'name' => 'Vật tư phụ',
-        'note' => 'Grants access to the Consumables section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Vật tư tiêu hao của ứng dụng.',
     ],
     'consumablesview' => [
         'name' => 'Xem vật tư tiêu hao',
@@ -174,7 +174,7 @@ return [
 
     'licenses' => [
         'name' => 'Bản quyền',
-        'note' => 'Grants access to the Licenses section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Bản quyền của ứng dụng.',
     ],
     'licensesview' => [
         'name' => 'Xem bản quyền',
@@ -211,7 +211,7 @@ return [
     ],
     'components' => [
         'name' => 'Các thành phần',
-        'note' => 'Grants access to the Components section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Linh kiện của ứng dụng.',
     ],
     'componentsview' => [
         'name' => 'Xem linh kiện',
@@ -236,7 +236,7 @@ return [
     ],
     'kits' => [
         'name' => 'Bộ dụng cụ đã tạo sẵn',
-        'note' => 'Grants access to the Predefined Kits section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Bộ kit đã tạo sẵn của ứng dụng.',
     ],
     'kitsview' => [
         'name' => 'Xem bộ kit đã tạo sẵn',
@@ -252,11 +252,11 @@ return [
     ],
     'users' => [
         'name' => 'Người dùng',
-        'note' => 'Grants access to the Users section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Người dùng của ứng dụng.',
     ],
     'usersview' => [
         'name' => 'Xem Người dùng',
-        'note' => 'Users with this permission will also be able to view edit and checkin history. Access to files uploaded to a user is gated separately by the Manage User Files permission.',
+        'note' => 'Người dùng có quyền này cũng có thể xem lịch sử chỉnh sửa và thu hồi. Quyền truy cập vào tệp của người dùng được kiểm soát riêng bởi quyền Quản lý tệp người dùng.',
     ],
     'userscreate' => [
         'name' => 'Tạo người dùng mới',
@@ -286,7 +286,7 @@ return [
     ],
     'categories' => [
         'name' => 'Danh mục',
-        'note' => 'Grants access to the Categories section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Danh mục của ứng dụng.',
     ],
     'categoriesview' => [
         'name' => 'Xem danh mục',
@@ -302,7 +302,7 @@ return [
     ],
     'departments' => [
         'name' => 'Phòng ban',
-        'note' => 'Grants access to the Departments section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Bộ phận của ứng dụng.',
     ],
     'departmentsview' => [
         'name' => 'Xem bộ phận',
@@ -318,7 +318,7 @@ return [
     ],
     'locations' => [
         'name' => 'Địa phương',
-        'note' => 'Grants access to the Locations section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Địa điểm của ứng dụng.',
     ],
     'locationsview' => [
         'name' => 'Xem địa điểm',
@@ -366,7 +366,7 @@ return [
     ],
     'suppliers' => [
         'name' => 'Nhà cung cấp',
-        'note' => 'Grants access to the Suppliers section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Nhà cung cấp của ứng dụng.',
     ],
     'suppliersview' => [
         'name' => 'Xem nhà cung cấp',
@@ -382,7 +382,7 @@ return [
     ],
     'manufacturers' => [
         'name' => 'Nhà sản xuất',
-        'note' => 'Grants access to the Manufacturers section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Nhà sản xuất của ứng dụng.',
     ],
     'manufacturersview' => [
         'name' => 'Xem nhà sản xuất',
@@ -398,7 +398,7 @@ return [
     ],
     'companies' => [
         'name' => 'Các công ty',
-        'note' => 'Grants access to the Companies section of the application.',
+        'note' => 'Cấp quyền truy cập vào phần Công ty của ứng dụng.',
     ],
     'companiesview' => [
         'name' => 'Xem công ty',

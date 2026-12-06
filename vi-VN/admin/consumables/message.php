@@ -2,7 +2,7 @@
 
 return [
 
-    'invalid_category_type' => 'The category must be a consumable category.',
+    'invalid_category_type' => 'Danh mục phải là danh mục vật tư tiêu hao.',
     'does_not_exist' => 'Vật tư phụ không tồn tại.',
 
     'create' => [
@@ -19,8 +19,8 @@ return [
         'confirm' => 'Bạn có chắc chắn muốn xóa tài liệu này không?',
         'error' => 'Có vấn đề khi xóa vật tư phụ. Xin vui lòng thử lại.',
         'success' => 'Tài liệu tiêu thụ đã bị xoá thành công.',
-        'bulk_success' => 'Consumable deleted successfully.|:count consumables were deleted successfully.',
-        'partial_success' => ':count consumable was deleted successfully, but others could not be deleted. See below for details.|:count consumables were deleted successfully, but others could not be deleted. See below for details.',
+        'bulk_success' => 'Vật tư tiêu hao đã được xóa thành công.|:count vật tư tiêu hao đã được xóa thành công.',
+        'partial_success' => ':count vật tư tiêu hao đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count vật tư tiêu hao đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
     ],
 
     'checkout' => [

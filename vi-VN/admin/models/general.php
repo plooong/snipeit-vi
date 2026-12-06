@@ -9,9 +9,9 @@ return [
     'bulk_delete_warn' => 'Bạn sắp xóa một model tài sản.|Bạn sắp xóa :model_count model tài sản.',
     'restore' => 'Khôi phục Model',
     'requestable' => 'Người dùng có thể yêu cầu model này',
-    'mfg_marketing_name' => 'Marketing name',
-    'mfg_release_date' => 'Release date',
-    'mfg_discontinued_date' => 'Discontinued date',
+    'mfg_marketing_name' => 'Tên marketing',
+    'mfg_release_date' => 'Ngày phát hành',
+    'mfg_discontinued_date' => 'Ngày ngừng sản xuất',
     'show_mac_address' => 'Hiển thị trường địa chỉ MAC trong tài sản của model này',
     'view_deleted' => 'Xem Model đã xoá',
     'view_models' => 'Xem model',
@@ -19,7 +19,7 @@ return [
     'no_custom_field' => 'Không có trường tùy chỉnh',
     'add_default_values' => 'Thêm giá trị mặc định',
     'importer' => [
-        'require_serial' => 'Require Serial',
-        'serial_required' => 'Serial Required',
+        'require_serial' => 'Yêu cầu số serial',
+        'serial_required' => 'Số serial bắt buộc',
     ],
 ];
