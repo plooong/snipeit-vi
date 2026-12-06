@@ -16,21 +16,21 @@ return [
     */
 
     'superuser' => [
-        'name' => 'Quản trị cao cấp',
-        'note' => 'Xác định xem người dùng có quyền truy cập đầy đủ vào tất cả khía cạnh của hệ thống quản trị hay không. Cài đặt này ghi đè TẤT CẢ các quyền cụ thể và hạn chế hơn trong toàn hệ thống.',
+        'name' => 'Siêu quản trị',
+        'note' => 'Xác định xem người dùng có toàn quyền truy cập vào tất cả các khía cạnh của quản trị hay không. Cài đặt này ghi đè TẤT CẢ các quyền cụ thể và hạn chế hơn trong toàn hệ thống.',
     ],
     'admin' => [
-        'name' => 'Quyền truy cập Quản trị',
-        'note' => 'Xác định xem người dùng có quyền truy cập vào hầu hết các khía cạnh của hệ thống NGOẠI TRỪ Cài đặt Quản trị Hệ thống hay không. Người dùng này có thể quản lý người dùng, địa điểm, danh mục, v.v., nhưng BỊ ràng buộc bởi Hỗ trợ Nhiều Công ty Đầy đủ nếu được bật.',
+        'name' => 'Truy cập quản trị',
+        'note' => 'Xác định xem người dùng có quyền truy cập vào hầu hết các khía cạnh của hệ thống NGOẠI TRỪ Cài đặt quản trị hệ thống. Những người dùng này có thể quản lý người dùng, địa điểm, danh mục, v.v., nhưng BỊ GIỚI HẠN bởi Hỗ trợ nhiều công ty đầy đủ nếu được bật.',
     ],
 
     'import' => [
         'name' => 'Nhập CSV',
-        'note' => 'Cho phép người dùng nhập dữ liệu ngay cả khi quyền truy cập vào người dùng, tài sản, v.v. bị từ chối ở nơi khác.',
+        'note' => 'Điều này cho phép người dùng nhập dữ liệu ngay cả khi quyền truy cập vào người dùng, tài sản, v.v. bị từ chối ở nơi khác.',
     ],
 
     'reports' => [
-        'name' => 'Quyền truy cập Báo cáo',
+        'name' => 'Truy cập báo cáo',
         'note' => 'Xác định xem người dùng có quyền truy cập vào phần Báo cáo của ứng dụng hay không.',
     ],
 
@@ -41,7 +41,7 @@ return [
 
     'assetsview' => [
         'name' => 'Xem tài sản',
-        'note' => 'Người dùng có quyền này cũng có thể xem (không chỉnh sửa hoặc xóa) các tệp tải lên cho model tài sản. Điều này giúp dễ dàng chia sẻ tài liệu chung như hướng dẫn sử dụng mà không cần tải lên riêng lẻ. Người dùng cũng có thể xem lịch sử chỉnh sửa và thu hồi.',
+        'note' => 'Lưu ý rằng người dùng với quyền này cũng có thể xem (không sửa đổi hoặc xóa) các tệp được tải lên model tài sản. Điều này giúp dễ dàng chia sẻ tài liệu chung như hướng dẫn sử dụng qua nhiều tài sản mà không phải tải lên từng tài sản, và tránh phải cấp quyền sửa đổi tệp tài sản cho người dùng. Người dùng với quyền này cũng có thể xem lịch sử chỉnh sửa và thu hồi.',
     ],
 
     'assetscreate' => [
@@ -58,12 +58,12 @@ return [
 
     'assetscheckin' => [
         'name' => 'Thu hồi',
-        'note' => 'Thu hồi tài sản đang được cấp phát về kho.',
+        'note' => 'Thu hồi tài sản đang được cấp phát trở lại vào kho.',
     ],
 
     'assetscheckout' => [
         'name' => 'Cấp phát',
-        'note' => 'Cấp phát tài sản trong kho cho người dùng.',
+        'note' => 'Gán tài sản trong kho bằng cách cấp phát chúng.',
     ],
 
     'assetsaudit' => [
@@ -72,13 +72,13 @@ return [
     ],
 
     'assetsviewrequestable' => [
-        'name' => 'Xem thiết bị có thể yêu cầu',
-        'note' => 'Cho phép người dùng xem các thiết bị được đánh dấu là có thể yêu cầu.',
+        'name' => 'Xem mục có thể yêu cầu',
+        'note' => 'Cho phép người dùng xem các mục được đánh dấu là có thể yêu cầu.',
     ],
 
     'assetsviewencrypted-custom-fields' => [
         'name' => 'Xem trường tùy chỉnh được mã hóa',
-        'note' => 'Cho phép người dùng xem và chỉnh sửa các trường tùy chỉnh được mã hóa trên tài sản.',
+        'note' => 'Cho phép người dùng xem và sửa đổi các trường tùy chỉnh được mã hóa trên tài sản.',
     ],
 
     'accessories' => [
@@ -100,76 +100,76 @@ return [
     ],
     'accessoriescheckout' => [
         'name' => 'Cấp phát phụ kiện',
-        'note' => 'Cấp phát phụ kiện trong kho cho người dùng.',
+        'note' => 'Gán phụ kiện trong kho bằng cách cấp phát chúng.',
     ],
     'accessoriescheckin' => [
         'name' => 'Thu hồi phụ kiện',
-        'note' => 'Thu hồi phụ kiện đang được cấp phát về kho.',
+        'note' => 'Thu hồi phụ kiện đang được cấp phát trở lại vào kho.',
     ],
     'accessoriesfiles' => [
         'name' => 'Quản lý tệp phụ kiện',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến phụ kiện.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến phụ kiện. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'assetsfiles' => [
         'name' => 'Quản lý tệp tài sản',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến tài sản.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến tài sản. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'usersfiles' => [
         'name' => 'Quản lý tệp người dùng',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến người dùng.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến người dùng. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'modelsfiles' => [
         'name' => 'Quản lý tệp model',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến model tài sản.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến model tài sản trên màn hình xem model và xem tài sản. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'departmentsfiles' => [
-        'name' => 'Quản lý tệp bộ phận',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến bộ phận.',
+        'name' => 'Quản lý tệp phòng ban',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến phòng ban. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'suppliersfiles' => [
         'name' => 'Quản lý tệp nhà cung cấp',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến nhà cung cấp.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến nhà cung cấp. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'locationsfiles' => [
         'name' => 'Quản lý tệp địa điểm',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến địa điểm.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến địa điểm. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'companiesfiles' => [
         'name' => 'Quản lý tệp công ty',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến công ty.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến công ty. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'consumablesfiles' => [
-        'name' => 'Quản lý tệp vật tư tiêu hao',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến vật tư tiêu hao.',
+        'name' => 'Quản lý tệp vật tư phụ',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến vật tư phụ. (Chỉ có ý nghĩa khi có quyền xem trở lên.)',
     ],
 
     'consumables' => [
         'name' => 'Vật tư phụ',
-        'note' => 'Cấp quyền truy cập vào phần Vật tư tiêu hao của ứng dụng.',
+        'note' => 'Cấp quyền truy cập vào phần Vật tư phụ của ứng dụng.',
     ],
     'consumablesview' => [
-        'name' => 'Xem vật tư tiêu hao',
+        'name' => 'Xem vật tư phụ',
     ],
     'consumablescreate' => [
-        'name' => 'Tạo vật tư tiêu hao mới',
+        'name' => 'Tạo vật tư phụ mới',
     ],
     'consumablesedit' => [
-        'name' => 'Chỉnh sửa vật tư tiêu hao',
+        'name' => 'Chỉnh sửa vật tư phụ',
     ],
     'consumablesdelete' => [
-        'name' => 'Xóa vật tư tiêu hao',
+        'name' => 'Xóa vật tư phụ',
     ],
     'consumablescheckout' => [
-        'name' => 'Cấp phát vật tư tiêu hao',
-        'note' => 'Cấp phát vật tư tiêu hao trong kho cho người dùng.',
+        'name' => 'Cấp phát vật tư phụ',
+        'note' => 'Gán vật tư phụ trong kho bằng cách cấp phát chúng.',
     ],
 
     'licenses' => [
@@ -198,11 +198,11 @@ return [
     ],
     'licensesfiles' => [
         'name' => 'Quản lý tệp bản quyền',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến bản quyền.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến bản quyền.',
     ],
     'componentsfiles' => [
         'name' => 'Quản lý tệp linh kiện',
-        'note' => 'Cho phép người dùng tải lên, tải về và xóa tệp liên quan đến linh kiện.',
+        'note' => 'Cho phép người dùng tải lên, tải xuống và xóa tệp liên quan đến linh kiện.',
     ],
 
     'licenseskeys' => [
@@ -228,27 +228,27 @@ return [
 
     'componentscheckout' => [
         'name' => 'Cấp phát linh kiện',
-        'note' => 'Cấp phát linh kiện trong kho.',
+        'note' => 'Gán linh kiện trong kho bằng cách cấp phát chúng.',
     ],
     'componentscheckin' => [
         'name' => 'Thu hồi linh kiện',
-        'note' => 'Thu hồi linh kiện đang được cấp phát về kho.',
+        'note' => 'Thu hồi linh kiện đang được cấp phát trở lại vào kho.',
     ],
     'kits' => [
         'name' => 'Bộ dụng cụ đã tạo sẵn',
-        'note' => 'Cấp quyền truy cập vào phần Bộ kit đã tạo sẵn của ứng dụng.',
+        'note' => 'Cấp quyền truy cập vào phần Bộ dụng cụ đã tạo sẵn của ứng dụng.',
     ],
     'kitsview' => [
-        'name' => 'Xem bộ kit đã tạo sẵn',
+        'name' => 'Xem bộ dụng cụ đã tạo sẵn',
     ],
     'kitscreate' => [
-        'name' => 'Tạo bộ kit đã tạo sẵn mới',
+        'name' => 'Tạo bộ dụng cụ đã tạo sẵn mới',
     ],
     'kitsedit' => [
-        'name' => 'Chỉnh sửa bộ kit đã tạo sẵn',
+        'name' => 'Chỉnh sửa bộ dụng cụ đã tạo sẵn',
     ],
     'kitsdelete' => [
-        'name' => 'Xóa bộ kit đã tạo sẵn',
+        'name' => 'Xóa bộ dụng cụ đã tạo sẵn',
     ],
     'users' => [
         'name' => 'Người dùng',
@@ -256,7 +256,7 @@ return [
     ],
     'usersview' => [
         'name' => 'Xem Người dùng',
-        'note' => 'Người dùng có quyền này cũng có thể xem lịch sử chỉnh sửa và thu hồi. Quyền truy cập vào tệp của người dùng được kiểm soát riêng bởi quyền Quản lý tệp người dùng.',
+        'note' => 'Người dùng với quyền này cũng có thể xem lịch sử chỉnh sửa và thu hồi. Quyền truy cập tệp được tải lên cho người dùng được kiểm soát riêng bởi quyền Quản lý tệp người dùng.',
     ],
     'userscreate' => [
         'name' => 'Tạo người dùng mới',
@@ -268,8 +268,8 @@ return [
         'name' => 'Xóa người dùng',
     ],
     'models' => [
-        'name' => 'Model',
-        'note' => 'Cấp quyền truy cập vào phần Model của ứng dụng.',
+        'name' => 'Models',
+        'note' => 'Cấp quyền truy cập vào phần Models của ứng dụng.',
     ],
     'modelsview' => [
         'name' => 'Xem model',
@@ -302,19 +302,19 @@ return [
     ],
     'departments' => [
         'name' => 'Phòng ban',
-        'note' => 'Cấp quyền truy cập vào phần Bộ phận của ứng dụng.',
+        'note' => 'Cấp quyền truy cập vào phần Phòng ban của ứng dụng.',
     ],
     'departmentsview' => [
-        'name' => 'Xem bộ phận',
+        'name' => 'Xem phòng ban',
     ],
     'departmentscreate' => [
-        'name' => 'Tạo bộ phận mới',
+        'name' => 'Tạo phòng ban mới',
     ],
     'departmentsedit' => [
-        'name' => 'Chỉnh sửa bộ phận',
+        'name' => 'Chỉnh sửa phòng ban',
     ],
     'departmentsdelete' => [
-        'name' => 'Xóa bộ phận',
+        'name' => 'Xóa phòng ban',
     ],
     'locations' => [
         'name' => 'Địa phương',
@@ -334,7 +334,7 @@ return [
     ],
     'status-labels' => [
         'name' => 'Nhãn tình trạng',
-        'note' => 'Cấp quyền truy cập vào phần Nhãn tình trạng được sử dụng bởi Tài sản.',
+        'note' => 'Cấp quyền truy cập vào phần Nhãn tình trạng của ứng dụng được sử dụng bởi Tài sản.',
     ],
     'statuslabelsview' => [
         'name' => 'Xem nhãn tình trạng',
@@ -350,7 +350,7 @@ return [
     ],
     'custom-fields' => [
         'name' => 'Trường tùy chỉnh',
-        'note' => 'Cấp quyền truy cập vào phần Trường tùy chỉnh được sử dụng bởi Tài sản.',
+        'note' => 'Cấp quyền truy cập vào phần Trường tùy chỉnh của ứng dụng được sử dụng bởi Tài sản.',
     ],
     'customfieldsview' => [
         'name' => 'Xem trường tùy chỉnh',
@@ -413,28 +413,28 @@ return [
         'name' => 'Xóa công ty',
     ],
     'user-self-accounts' => [
-        'name' => 'Tài khoản tự quản',
-        'note' => 'Cấp cho người dùng không phải quản trị viên khả năng quản lý một số khía cạnh nhất định trong tài khoản của chính họ.',
+        'name' => 'Tài khoản cá nhân người dùng',
+        'note' => 'Cho phép người dùng không phải quản trị viên quản lý một số khía cạnh nhất định trong tài khoản người dùng của chính họ.',
     ],
     'selftwo-factor' => [
         'name' => 'Quản lý xác thực hai yếu tố',
         'note' => 'Cho phép người dùng bật, tắt và quản lý xác thực hai yếu tố cho tài khoản của chính họ.',
     ],
     'selfapi' => [
-        'name' => 'Quản lý mã API',
-        'note' => 'Cho phép người dùng tạo, xem và thu hồi mã API của chính họ. Mã API sẽ có cùng quyền với người dùng tạo ra chúng.',
+        'name' => 'Quản lý API Token',
+        'note' => 'Cho phép người dùng tạo, xem và thu hồi API token của chính họ. Token người dùng sẽ có cùng quyền với người dùng đã tạo chúng.',
     ],
     'selfedit-location' => [
         'name' => 'Chỉnh sửa địa điểm',
-        'note' => 'Cho phép người dùng chỉnh sửa địa điểm liên kết với tài khoản của chính họ.',
+        'note' => 'Cho phép người dùng chỉnh sửa địa điểm liên kết với tài khoản người dùng của chính họ.',
     ],
     'selfcheckout-assets' => [
         'name' => 'Tự cấp phát tài sản',
-        'note' => 'Cho phép người dùng cấp phát tài sản cho chính mình mà không cần sự can thiệp của quản trị viên.',
+        'note' => 'Cho phép người dùng cấp phát tài sản cho chính họ mà không cần sự can thiệp của quản trị viên.',
     ],
     'selfview-purchase-cost' => [
         'name' => 'Xem chi phí mua hàng',
-        'note' => 'Cho phép người dùng xem chi phí mua hàng của các thiết bị trong trang xem tài khoản của họ.',
+        'note' => 'Cho phép người dùng xem chi phí mua hàng của các mục trong chế độ xem tài khoản của họ.',
     ],
 
     'depreciations' => [
@@ -448,10 +448,10 @@ return [
         'name' => 'Chỉnh sửa cài đặt khấu hao',
     ],
     'depreciationsdelete' => [
-        'name' => 'Xóa bản ghi khấu hao',
+        'name' => 'Xóa hồ sơ khấu hao',
     ],
     'depreciationscreate' => [
-        'name' => 'Tạo bản ghi khấu hao',
+        'name' => 'Tạo hồ sơ khấu hao',
     ],
 
     'grant_all' => 'Cấp tất cả quyền cho :area',
@@ -460,6 +460,6 @@ return [
     'grant' => 'Cấp quyền cho :area',
     'deny' => 'Từ chối quyền cho :area',
     'inherit' => 'Kế thừa quyền cho :area từ nhóm quyền',
-    'use_groups' => 'Chúng tôi khuyến nghị sử dụng Nhóm quyền thay vì gán quyền riêng lẻ để dễ quản lý hơn.',
+    'use_groups' => 'Chúng tôi đặc biệt khuyến nghị sử dụng Nhóm quyền thay vì gán quyền riêng lẻ để dễ quản lý hơn.',
 
 ];

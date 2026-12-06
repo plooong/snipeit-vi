@@ -8,7 +8,7 @@ return [
     'default_label' => 'Nhãn mặc định',
     'default_label_help' => 'Điều này được sử dụng để đảm bảo thông dụng nhất của tình trạng nhãn xuất hiện ở phía trên hộp chọn khi tạo/chỉnh sửa tài sản.',
     'deployable' => 'Cho phép cấp phát',
-    'info' => 'Các loại nhãn tình trạng dùng để mô tả các trạng thái khác nhau của tài sản. Chúng có thể đang sửa chữa, bị mất/bị đánh cắp, v.v. Bạn có thể tạo nhãn tình trạng mới cho tài sản có thể triển khai, đang chờ và đã lưu trữ theo quy trình làm việc của mình. Để biết thêm thông tin, <a href="https://snipe-it.readme.io/docs/overview#status-labels" target="_blank">xem tài liệu <i class="fa fa-external-link"></i></a>.',
+    'info' => 'Các loại nhãn tình trạng được dùng để mô tả các trạng thái khác nhau của tài sản. Chúng có thể đang được sửa chữa, bị mất/đánh cắp, v.v. Bạn có thể tạo nhãn tình trạng mới cho tài sản có thể cấp phát, đang chờ và đã lưu trữ theo quy trình làm việc của mình. Để biết thêm thông tin, <a href="https://snipe-it.readme.io/docs/overview#status-labels" target="_blank">xem tài liệu hướng dẫn <i class="fa fa-external-link"></i></a>.',
     'name' => 'Tên tình trạng',
     'pending' => 'Đang chờ',
     'status_type' => 'Loại tình trạng',

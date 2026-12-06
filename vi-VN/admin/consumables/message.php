@@ -2,7 +2,7 @@
 
 return [
 
-    'invalid_category_type' => 'Danh mục phải là danh mục vật tư tiêu hao.',
+    'invalid_category_type' => 'Danh mục phải là danh mục vật tư phụ.',
     'does_not_exist' => 'Vật tư phụ không tồn tại.',
 
     'create' => [
@@ -19,8 +19,8 @@ return [
         'confirm' => 'Bạn có chắc chắn muốn xóa tài liệu này không?',
         'error' => 'Có vấn đề khi xóa vật tư phụ. Xin vui lòng thử lại.',
         'success' => 'Tài liệu tiêu thụ đã bị xoá thành công.',
-        'bulk_success' => 'Vật tư tiêu hao đã được xóa thành công.|:count vật tư tiêu hao đã được xóa thành công.',
-        'partial_success' => ':count vật tư tiêu hao đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count vật tư tiêu hao đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
+        'bulk_success' => 'Vật tư phụ đã xóa thành công.|:count vật tư phụ đã được xóa thành công.',
+        'partial_success' => ':count vật tư phụ đã được xóa thành công, nhưng những mục khác không thể xóa. Xem chi tiết bên dưới.|:count vật tư phụ đã được xóa thành công, nhưng những mục khác không thể xóa. Xem chi tiết bên dưới.',
     ],
 
     'checkout' => [
@@ -33,7 +33,7 @@ return [
     'consumed' => [
         'success' => 'Lần phân phối đã được đánh dấu là đã tiêu dùng.',
         'bulk_success' => ':count lần phân phối đã được đánh dấu là đã tiêu dùng.|:count lần phân phối đã được đánh dấu là đã tiêu dùng.',
-        'already' => 'Lần phân phối đó đã được đánh dấu là đã tiêu dùng trước đó.',
+        'already' => 'Lần phân phối đó đã được đánh dấu là đã tiêu dùng.',
         'error' => 'Không thể đánh dấu lần phân phối là đã tiêu dùng, vui lòng thử lại.',
         'no_rows_selected' => 'Không có lần phân phối hợp lệ nào được chọn.',
     ],
@@ -45,23 +45,23 @@ return [
     ],
 
     'restore' => [
-        'error' => 'Vật tư tiêu hao chưa được khôi phục, vui lòng thử lại',
-        'success' => 'Vật tư tiêu hao đã được khôi phục thành công.',
+        'error' => 'Vật tư phụ chưa được khôi phục, vui lòng thử lại',
+        'success' => 'Vật tư phụ đã được khôi phục thành công.',
     ],
 
     'bulk' => [
-        'no_consumables_selected' => 'Không có vật tư tiêu hao nào được chọn.',
+        'no_consumables_selected' => 'Không có vật tư phụ nào được chọn.',
         'no_action_selected' => 'Vui lòng chọn một thao tác từ danh sách thả xuống.',
         'no_fields_updated' => 'Không có trường nào được thay đổi, vì vậy không có gì được cập nhật.',
-        'skipped_unauthorized' => ':count vật tư tiêu hao đã bị bỏ qua vì bạn không có quyền cập nhật chúng.',
+        'skipped_unauthorized' => ':count vật tư phụ đã bị bỏ qua vì bạn không có quyền cập nhật chúng.',
 
         'update' => [
-            'success' => ':count vật tư tiêu hao đã được cập nhật.|:count vật tư tiêu hao đã được cập nhật.',
-            'none_updated' => 'Vật tư tiêu hao đã chọn không thể cập nhật. Xem lỗi bên dưới để biết chi tiết.|Không có vật tư tiêu hao nào được chọn có thể cập nhật. Xem lỗi bên dưới để biết chi tiết.',
+            'success' => ':count vật tư phụ đã được cập nhật.|:count vật tư phụ đã được cập nhật.',
+            'none_updated' => 'Vật tư phụ đã chọn không thể được cập nhật. Xem lỗi bên dưới để biết chi tiết.|Không có vật tư phụ nào trong số đã chọn có thể được cập nhật. Xem lỗi bên dưới để biết chi tiết.',
         ],
 
         'restore' => [
-            'success' => ':count vật tư tiêu hao đã được khôi phục.|:count vật tư tiêu hao đã được khôi phục.',
+            'success' => ':count vật tư phụ đã được khôi phục.|:count vật tư phụ đã được khôi phục.',
         ],
     ],
 ];

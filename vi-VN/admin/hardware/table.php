@@ -25,9 +25,9 @@ return [
     'image' => 'Hình ảnh Thiết bị',
     'days_without_acceptance' => 'Những ngày không chấp nhận',
     'monthly_depreciation' => 'Khấu hao tháng',
-    'requesting_user' => 'Requested By',
+    'requesting_user' => 'Yêu cầu bởi',
     'pending_requesters' => 'Cũng được yêu cầu bởi',
     'requested_date' => 'Ngày yêu cầu',
     'changed' => 'Đã thay đổi',
-    'icon' => 'Icon',
+    'icon' => 'Biểu tượng',
 ];

@@ -11,7 +11,7 @@ return [
     'edit' => 'Sửa Phụ kiện',
     'eula_text' => 'Hạng mục điều khoản sử dụng',
     'eula_text_help' => 'Trường này cho phép bạn thay đổi các điều khoản sử dụng (EULAs) cho từng loại tài sản cụ thể. Nếu chỉ có một EULA cho tất cả các tài sản, bạn có thể chọn ô vuông bên dưới để sử dụng làm mặc định.',
-    'require_acceptance' => 'Yêu cầu người dùng xác nhận chấp nhận thiết bị trong danh mục này.',
+    'require_acceptance' => 'Yêu cầu người dùng xác nhận chấp nhận mục trong danh mục này.',
     'no_default_eula' => 'Điều khoản sử dụng mặc định chưa được thiết lập. Hãy thêm một cái vào trong phần Settings.',
     'total' => 'Tổng số',
     'remaining' => 'Sẵn có',
@@ -21,6 +21,6 @@ return [
     'use_default_eula_disabled' => '<del>Dùng điều khoản sử dụng mặc định.<del> Điều khoản sử dụng chưa được thiết lập. Hãy thêm một cái vào trong phần Settings.',
     'clone' => 'Nhân bản phụ kiện',
     'delete_disabled' => 'Không thể xóa phụ kiện này vì một số thiết bị đã được kiểm tra đưa ra.',
-    'accessory_deleted_warning' => 'Phụ kiện này đã bị xóa. Bạn phải khôi phục trước khi có thể gán nó.',
+    'accessory_deleted_warning' => 'Phụ kiện này đã bị xóa. Bạn phải khôi phục nó trước khi có thể gán nó.',
 
 ];

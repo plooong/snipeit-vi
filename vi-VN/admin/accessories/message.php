@@ -20,8 +20,8 @@ return [
         'confirm' => 'Bạn có chắc muốn xoá phụ kiện này không?',
         'error' => 'Có lỗi xảy ra khi xoá phụ kiện. Vui lòng thử lại.',
         'success' => 'Phụ kiện đã được xoá thành công.',
-        'bulk_success' => 'Phụ kiện đã được xóa thành công.|:count phụ kiện đã được xóa thành công.',
-        'partial_success' => ':count phụ kiện đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count phụ kiện đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
+        'bulk_success' => 'Phụ kiện đã xóa thành công.|:count phụ kiện đã được xóa thành công.',
+        'partial_success' => ':count phụ kiện đã được xóa thành công, nhưng những phụ kiện khác không thể xóa. Xem chi tiết bên dưới.|:count phụ kiện đã được xóa thành công, nhưng những phụ kiện khác không thể xóa. Xem chi tiết bên dưới.',
     ],
 
     'checkout' => [
@@ -30,14 +30,14 @@ return [
         'unavailable' => 'Không có sẵn phụ kiện để xuất. Hãy kiểm tra số lượng có sẵn',
         'user_does_not_exist' => 'Người dùng này không tồn tại. Bạn hãy thử lại.',
         'checkout_qty' => [
-            'lte' => 'Hiện chỉ còn một phụ kiện loại này, nhưng bạn đang cố cấp phát :checkout_qty. Hãy điều chỉnh số lượng hoặc tổng tồn kho rồi thử lại.|Hiện còn :number_currently_remaining phụ kiện, nhưng bạn đang cố cấp phát :checkout_qty. Hãy điều chỉnh số lượng hoặc tổng tồn kho rồi thử lại.',
+            'lte' => 'Hiện chỉ còn một phụ kiện loại này, nhưng bạn đang cố gắng cấp phát :checkout_qty. Vui lòng điều chỉnh số lượng cấp phát hoặc tổng tồn kho của phụ kiện này và thử lại.|Hiện còn :number_currently_remaining phụ kiện, nhưng bạn đang cố gắng cấp phát :checkout_qty. Vui lòng điều chỉnh số lượng cấp phát hoặc tổng tồn kho của phụ kiện này và thử lại.',
         ],
 
     ],
 
     'checkin' => [
         'error' => 'Phụ kiện chưa được kho. Bạn hãy thử lại',
-        'success' => 'Phụ kiện được nhập kho thành công.',
+        'success' => 'Phuk kiện được nhập kho thành công.',
         'user_does_not_exist' => 'Người dùng này không tồn tại. Bạn hãy thử lại.',
     ],
 
@@ -54,7 +54,7 @@ return [
 
         'update' => [
             'success' => ':count phụ kiện đã được cập nhật.|:count phụ kiện đã được cập nhật.',
-            'none_updated' => 'Phụ kiện đã chọn không thể cập nhật. Xem lỗi bên dưới để biết chi tiết.|Không có phụ kiện nào được chọn có thể cập nhật. Xem lỗi bên dưới để biết chi tiết.',
+            'none_updated' => 'Phụ kiện đã chọn không thể được cập nhật. Xem lỗi bên dưới để biết chi tiết.|Không có phụ kiện nào trong số đã chọn có thể được cập nhật. Xem lỗi bên dưới để biết chi tiết.',
         ],
 
         'restore' => [
@@ -67,11 +67,11 @@ return [
         ],
 
         'checkout' => [
-            'nothing_selectable' => 'Không có phụ kiện nào được chọn có thể cấp phát. Phụ kiện đã lưu trữ và phụ kiện hết hàng bị loại trừ.',
-            'excluded_notice' => 'Các phụ kiện sau đây đã bị loại khỏi lần cấp phát này vì chúng đã lưu trữ hoặc hết hàng:',
-            'skipped_archived' => ':name đã bị bỏ qua vì đã được lưu trữ.',
-            'skipped_unavailable' => ':name đã bị bỏ qua vì hiện không có đơn vị nào sẵn có.',
-            'skipped_company_mismatch' => ':name đã bị bỏ qua vì thuộc công ty khác (:item_company) so với mục tiêu đã chọn.',
+            'nothing_selectable' => 'Không có phụ kiện nào trong số đã chọn có thể cấp phát. Phụ kiện đã lưu trữ và phụ kiện hết hàng sẽ bị loại trừ.',
+            'excluded_notice' => 'Các phụ kiện sau đây đã bị loại khỏi lần cấp phát này vì chúng đã được lưu trữ hoặc hết hàng:',
+            'skipped_archived' => ':name đã bị bỏ qua vì nó đã được lưu trữ.',
+            'skipped_unavailable' => ':name đã bị bỏ qua vì hiện không còn đơn vị nào.',
+            'skipped_company_mismatch' => ':name đã bị bỏ qua vì nó thuộc công ty khác (:item_company) so với mục tiêu đã chọn.',
             'summary' => ':checked_out trong :total phụ kiện đã được cấp phát.',
         ],
     ],

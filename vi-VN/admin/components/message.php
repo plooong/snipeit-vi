@@ -2,16 +2,16 @@
 
 return [
 
-    'does_not_exist' => 'Linh kiện không tồn tại.',
+    'does_not_exist' => 'Hợp phần không tồn tại.',
 
     'create' => [
-        'error' => 'Linh kiện chưa được tạo, vui lòng thử lại.',
-        'success' => 'Linh kiện đã được tạo thành công.',
+        'error' => 'Hợp phần đã không được tạo, vui lòng thử lại.',
+        'success' => 'Thành phần thành công.',
     ],
 
     'update' => [
-        'error' => 'Linh kiện chưa được cập nhật, vui lòng thử lại',
-        'success' => 'Linh kiện đã được cập nhật thành công.',
+        'error' => 'Hợp phần đã không được cập nhật, vui lòng thử lại',
+        'success' => 'Thành phần được cập nhật thành công.',
     ],
 
     'restore' => [
@@ -23,7 +23,7 @@ return [
         'confirm' => 'Bạn có chắc chắn muốn xoá thành phần này?',
         'error' => 'Đã xảy ra sự cố khi xóa thành phần này. Vui lòng thử lại.',
         'success' => 'Thành phần đã được xóa thành công.',
-        'error_qty' => 'Một số linh kiện loại này vẫn đang được cấp phát. Vui lòng thu hồi về trước khi xóa.',
+        'error_qty' => 'Một số linh kiện loại này vẫn đang được cấp phát. Vui lòng thu hồi chúng và thử lại.',
     ],
 
     'checkout' => [
@@ -41,7 +41,7 @@ return [
 
         'update' => [
             'success' => ':count linh kiện đã được cập nhật.|:count linh kiện đã được cập nhật.',
-            'none_updated' => 'Linh kiện đã chọn không thể cập nhật. Xem lỗi bên dưới để biết chi tiết.|Không có linh kiện nào được chọn có thể cập nhật. Xem lỗi bên dưới để biết chi tiết.',
+            'none_updated' => 'Linh kiện đã chọn không thể được cập nhật. Xem lỗi bên dưới để biết chi tiết.|Không có linh kiện nào trong số đã chọn có thể được cập nhật. Xem lỗi bên dưới để biết chi tiết.',
         ],
 
         'delete' => [
@@ -55,7 +55,7 @@ return [
 
         'checkin_selected' => [
             'no_rows_selected' => 'Không có linh kiện đang cấp phát nào được chọn.',
-            'success' => ':unit_count đơn vị được thu hồi từ :count lần cấp phát.|:unit_count đơn vị được thu hồi từ :count lần cấp phát.',
+            'success' => ':unit_count đơn vị đã được thu hồi từ :count lần cấp phát.|:unit_count đơn vị đã được thu hồi từ :count lần cấp phát.',
         ],
     ],
 

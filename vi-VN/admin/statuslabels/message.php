@@ -2,9 +2,9 @@
 
 return [
 
-    'does_not_exist' => 'Nhãn Trạng thái không tồn tại.',
+    'does_not_exist' => 'Nhãn trạng thái không tồn tại.',
     'deleted_label' => 'Tình trạng nhãn đã xóa',
-    'assoc_assets' => 'Nhãn Trạng thái này hiện được liên kết với ít nhất một Tài sản và không thể bị xóa. Vui lòng cập nhật nội dung của bạn để không tham khảo trạng thái này nữa và thử lại.',
+    'assoc_assets' => 'Nhãn trạng thái này hiện được liên kết với ít nhất một Tài sản và không thể bị xóa. Vui lòng cập nhật nội dung của bạn để không tham khảo trạng thái này nữa và thử lại.',
 
     'create' => [
         'error' => 'Nhãn trạng thái không được tạo, vui lòng thử lại.',
@@ -12,16 +12,16 @@ return [
     ],
 
     'update' => [
-        'error' => 'Nhãn tình trạng chưa được cập nhật, xin vui lòng thử lại',
-        'success' => 'Nhãn trạng thái đã được cập nhật thành công.',
+        'error' => 'Nhãn tình trạng không được cập nhật, xin vui lòng thử lại',
+        'success' => 'Nhãn trạng thái được tạo thành công.',
     ],
 
     'delete' => [
         'confirm' => 'Bạn có chắc bạn muốn xóa nhãn tình trạng này?',
         'error' => 'Đã xảy ra sự cố khi xóa Nhãn trạng thái. Vui lòng thử lại.',
         'success' => 'Nhãn Trạng thái đã bị xóa thành công.',
-        'bulk_success' => 'Nhãn tình trạng đã được xóa thành công.|:count nhãn tình trạng đã được xóa thành công.',
-        'partial_success' => 'Nhãn tình trạng đã được xóa thành công. Xem thêm thông tin bên dưới. | :count nhãn tình trạng đã được xóa thành công. Xem thêm thông tin bên dưới.',
+        'bulk_success' => 'Nhãn tình trạng đã xóa thành công.|:count nhãn tình trạng đã được xóa thành công.',
+        'partial_success' => 'Nhãn tình trạng đã xóa thành công. Xem thêm thông tin bên dưới. | :count nhãn tình trạng đã được xóa thành công. Xem thêm thông tin bên dưới.',
     ],
 
     'help' => [

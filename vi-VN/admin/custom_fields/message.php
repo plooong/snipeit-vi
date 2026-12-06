@@ -23,9 +23,9 @@ return [
             'error' => 'Đã xảy ra sự cố khi xóa trường. Vui lòng thử lại.',
             'success' => 'Trường đã bị xóa thành công.',
             'in_use' => 'Trường vẫn đang được sử dụng.',
-            'in_use_named' => ':name vẫn còn được đính kèm với ít nhất một fieldset và không thể xóa.',
-            'bulk_success' => 'Trường đã được xóa thành công.|:count trường đã được xóa thành công.',
-            'partial_success' => ':count trường đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count trường đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
+            'in_use_named' => ':name vẫn còn liên kết với ít nhất một nhóm trường và không thể xóa.',
+            'bulk_success' => 'Trường đã xóa thành công.|:count trường đã được xóa thành công.',
+            'partial_success' => ':count trường đã được xóa thành công, nhưng những trường khác không thể xóa. Xem chi tiết bên dưới.|:count trường đã được xóa thành công, nhưng những trường khác không thể xóa. Xem chi tiết bên dưới.',
         ],
 
     ],
@@ -49,20 +49,20 @@ return [
             'error' => 'Có vấn đề xóa fieldset. Vui lòng thử lại.',
             'success' => 'Fieldset đã bị xóa thành công.',
             'in_use' => 'Fieldset vẫn đang được sử dụng.',
-            'in_use_named' => ':name vẫn còn được đính kèm với ít nhất một model tài sản và không thể xóa.',
-            'bulk_success' => 'Fieldset đã được xóa thành công.|:count fieldset đã được xóa thành công.',
-            'partial_success' => ':count fieldset đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.|:count fieldset đã xóa thành công, nhưng những cái khác không thể xóa. Xem chi tiết bên dưới.',
+            'in_use_named' => ':name vẫn còn liên kết với ít nhất một model tài sản và không thể xóa.',
+            'bulk_success' => 'Nhóm trường đã xóa thành công.|:count nhóm trường đã được xóa thành công.',
+            'partial_success' => ':count nhóm trường đã được xóa thành công, nhưng những nhóm khác không thể xóa. Xem chi tiết bên dưới.|:count nhóm trường đã được xóa thành công, nhưng những nhóm khác không thể xóa. Xem chi tiết bên dưới.',
         ],
 
         'clone' => [
-            'success' => 'Fieldset đã được nhân bản thành công.',
+            'success' => 'Nhóm trường đã được nhân bản thành công.',
         ],
 
     ],
 
     'fieldset_default_value' => [
 
-        'error' => 'Lỗi khi xác thực giá trị mặc định của fieldset.',
+        'error' => 'Lỗi khi xác thực giá trị mặc định của nhóm trường.',
 
     ],
 

@@ -70,7 +70,7 @@ return [
     ],
 
     'select_country' => 'Chọn quốc gia',
-    'select_currency' => 'Chọn tiền tệ',
+    'select_currency' => 'Chọn loại tiền tệ',
 
     'countries' => [
         'AC' => 'Ascension Island',
